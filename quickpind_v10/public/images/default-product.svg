@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#f8f9fa"/>
+  <rect x="60" y="60" width="280" height="280" rx="32" fill="#e9ecef"/>
+  <path d="M200 130 C165 130 137 158 137 193 C137 228 165 256 200 256 C235 256 263 228 263 193 C263 158 235 130 200 130Z" fill="#adb5bd"/>
+  <path d="M200 262 C154 262 115 281 115 305 L115 310 L285 310 L285 305 C285 281 246 262 200 262Z" fill="#adb5bd"/>
+  <text x="200" y="345" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#868e96">No Image</text>
+</svg>

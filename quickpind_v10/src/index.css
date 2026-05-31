@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Sora", ui-sans-serif, sans-serif;
+  --font-body:    "DM Sans", ui-sans-serif, sans-serif;
+
+  --color-green:        #0c831f;
+  --color-green-mid:    #0ea829;
+  --color-green-light:  #f0faf1;
+  --color-green-pale:   #e6f5e8;
+  --color-ink:          #111111;
+  --color-ink-2:        #3d3d3d;
+  --color-muted:        #888888;
+  --color-faint:        #c4c4c4;
+  --color-bg:           #f7f7f7;
+  --color-white:        #ffffff;
+  --color-border:       #ebebeb;
+  --color-border-light: #f3f3f3;
+
+  /* legacy */
+  --color-primary:      #0c831f;
+  --color-bg-dark:      #ffffff;
+  --color-cream:        #111111;
+  --color-text-muted:   #888888;
+  --color-surface-light:#f7f7f7;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; overscroll-behavior: none; }
+body {
+  background: #f7f7f7;
+  color: #111111;
+  font-family: "DM Sans", ui-sans-serif, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display { font-family: "Sora", ui-sans-serif, sans-serif; }
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@keyframes shimmer {
+  0%   { background-position: -600px 0; }
+  100% { background-position: 600px 0; }
+}
+.shimmer {
+  background: linear-gradient(90deg, #f0f0f0 25%, #fafafa 50%, #f0f0f0 75%);
+  background-size: 1200px 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.7); }
+}
+.pulse-dot { animation: pulse-dot 1.8s ease-in-out infinite; }

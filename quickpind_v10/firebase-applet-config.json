@@ -1,0 +1,10 @@
+{
+  "projectId": "quickpind-production",
+  "appId": "1:1050467997057:web:150269793d47463fdd4480",
+  "apiKey": "AIzaSyBJtxRUppmJ7y-3Nf7-BvNypQW97FlmiHA",
+  "authDomain": "quickpind-production.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-68f88b74-b6f4-4227-b8da-f789f728450b",
+  "storageBucket": "quickpind-production.firebasestorage.app",
+  "messagingSenderId": "1050467997057",
+  "measurementId": ""
+}
